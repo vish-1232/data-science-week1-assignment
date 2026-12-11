@@ -1,0 +1,121 @@
+Order_ID,Customer_ID,Product_Name,Category,Quantity,Unit_Price,Order_Date,Payment_Mode,Delivery_Status,City,Total_Amount
+1001,207,Mobile,Accessories,5,3930.0,2026-01-01,Debit Card,Cancelled,Thane,19650.0
+1002,220,Laptop,Accessories,3,2689.0,2026-01-02,Credit Card,Delivered,Thane,8067.0
+1003,229,Shoes,Accessories,4,1831.0,2026-01-03,Credit Card,Cancelled,Nagpur,7324.0
+1004,215,Shoes,Electronics,1,3016.0,2026-01-04,UPI,Delivered,Pune,3016.0
+1005,211,Shoes,Accessories,4,1215.0,2026-01-05,Debit Card,Pending,Nagpur,4860.0
+1006,208,Watch,Fashion,5,1548.0,2026-01-06,Cash,Pending,Nashik,7740.0
+1007,229,Laptop,Electronics,5,4811.0,2026-01-07,Credit Card,Pending,Nagpur,24055.0
+1008,221,Watch,Fashion,1,3287.0,2026-01-08,Credit Card,Pending,Nashik,3287.0
+1009,207,Watch,Fashion,3,3039.0,2026-01-09,Cash,Cancelled,Nashik,9117.0
+1010,226,Laptop,Fashion,2,535.0,2026-01-10,Cash,Delivered,Nashik,1070.0
+1011,219,Unknown,Accessories,1,4792.0,2026-01-11,Credit Card,Delivered,Nashik,4792.0
+1012,223,Laptop,Accessories,2,1095.0,2026-01-12,Credit Card,Cancelled,Mumbai,2190.0
+1013,211,Laptop,Electronics,2,3746.0,2026-01-13,Cash,Delivered,Nashik,7492.0
+1014,211,Shoes,Electronics,3,1051.0,2026-01-14,Credit Card,Pending,Thane,3153.0
+1015,224,Headphones,Accessories,2,1887.0,2026-01-15,UPI,Delivered,Thane,3774.0
+1016,221,Headphones,Fashion,2,2131.0,2026-01-16,Unknown,Pending,Mumbai,4262.0
+1017,204,Laptop,Electronics,3,3946.0,2026-01-17,Cash,Cancelled,Nashik,11838.0
+1018,208,Headphones,Accessories,2,2627.0,2026-01-18,Debit Card,Delivered,Nashik,5254.0
+1019,224,Headphones,Accessories,2,1768.0,2026-01-19,Cash,Cancelled,Nashik,3536.0
+1020,203,Laptop,Accessories,2,4200.0,2026-01-20,Cash,Delivered,Nagpur,8400.0
+1021,222,Headphones,Fashion,1,2938.0,2026-01-21,Debit Card,Pending,Pune,2938.0
+1022,221,Watch,Accessories,1,3698.0,2026-01-22,Debit Card,Cancelled,Nagpur,3698.0
+1023,202,Mobile,Accessories,1,4113.0,2026-01-23,Debit Card,Delivered,Pune,4113.0
+1024,224,Mobile,Accessories,3,1266.0,2026-01-24,UPI,Pending,Nashik,3798.0
+1025,212,Laptop,Accessories,5,4580.0,2026-01-25,Credit Card,Cancelled,Nashik,22900.0
+1026,230,Shoes,Electronics,2,2644.0,2026-01-26,UPI,Cancelled,Nagpur,5288.0
+1027,206,Laptop,Electronics,2,4307.0,2026-01-27,Credit Card,Delivered,Nagpur,8614.0
+1028,202,Shoes,Accessories,3,3573.0,2026-01-28,UPI,Delivered,Pune,10719.0
+1029,228,Mobile,Fashion,2,4169.0,2026-01-29,Credit Card,Delivered,Thane,8338.0
+1030,221,Laptop,Electronics,1,2746.0,2026-01-30,UPI,Pending,Pune,2746.0
+1031,201,Watch,Accessories,5,953.0,2026-01-31,Debit Card,Delivered,Nagpur,4765.0
+1032,212,Headphones,Electronics,4,2282.0,2026-02-01,Cash,Cancelled,Nagpur,9128.0
+1033,226,Shoes,Electronics,2,2974.0,2026-02-02,UPI,Cancelled,Mumbai,5948.0
+1034,222,Headphones,Fashion,1,3096.0,2026-02-03,Credit Card,Delivered,Nagpur,3096.0
+1035,229,Headphones,Accessories,4,4385.0,2026-02-04,Debit Card,Delivered,Mumbai,17540.0
+1036,212,Laptop,Accessories,5,975.0,2026-02-05,UPI,Cancelled,Thane,4875.0
+1037,225,Headphones,Fashion,4,1825.0,2026-02-06,UPI,Pending,Pune,7300.0
+1038,217,Watch,Fashion,1,3269.0,2026-02-07,Debit Card,Delivered,Pune,3269.0
+1039,227,Headphones,Accessories,4,617.0,2026-02-08,UPI,Delivered,Mumbai,2468.0
+1040,227,Laptop,Accessories,3,314.0,2026-02-09,Cash,Cancelled,Pune,942.0
+1041,210,Watch,Fashion,4,816.0,2026-02-10,UPI,Delivered,Nagpur,3264.0
+1042,228,Mobile,Electronics,2,4174.0,2026-02-11,Cash,Pending,Nashik,8348.0
+1043,228,Headphones,Electronics,2,3467.0,2026-02-12,Cash,Cancelled,Mumbai,6934.0
+1044,216,Laptop,Fashion,3,1025.0,2026-02-13,Debit Card,Delivered,Pune,3075.0
+1045,215,Mobile,Electronics,1,1716.0,2026-02-14,UPI,Cancelled,Mumbai,1716.0
+1046,230,Mobile,Fashion,2,3346.0,2026-02-15,Debit Card,Delivered,Mumbai,6692.0
+1047,230,Shoes,Electronics,5,612.0,2026-02-16,UPI,Delivered,Nashik,3060.0
+1048,215,Watch,Electronics,2,928.0,2026-02-17,UPI,Delivered,Nagpur,1856.0
+1049,230,Headphones,Accessories,2,3548.0,2026-02-18,Credit Card,Pending,Mumbai,7096.0
+1050,219,Laptop,Accessories,1,3008.0,2026-02-19,UPI,Pending,Pune,3008.0
+1051,212,Shoes,Electronics,4,875.0,2026-02-20,Debit Card,Cancelled,Thane,3500.0
+1052,223,Watch,Electronics,2,3665.0,2026-02-21,Cash,Delivered,Mumbai,7330.0
+1053,220,Shoes,Accessories,3,2704.0,2026-02-22,UPI,Delivered,Mumbai,8112.0
+1054,225,Watch,Accessories,4,3167.0,2026-02-23,Credit Card,Pending,Nashik,12668.0
+1055,203,Watch,Accessories,5,2986.0,2026-02-24,Debit Card,Delivered,Nagpur,14930.0
+1056,205,Headphones,Fashion,1,1322.0,2026-02-25,UPI,Pending,Thane,1322.0
+1057,219,Watch,Electronics,5,4279.0,2026-02-26,Debit Card,Delivered,Pune,21395.0
+1058,207,Shoes,Accessories,4,1771.0,2026-02-27,Credit Card,Cancelled,Thane,7084.0
+1059,221,Watch,Electronics,4,2343.0,2026-02-28,Credit Card,Delivered,Pune,9372.0
+1060,209,Headphones,Fashion,4,1887.0,2026-03-01,Debit Card,Delivered,Nagpur,7548.0
+1061,207,Headphones,Fashion,5,4332.0,2026-03-02,UPI,Pending,Pune,21660.0
+1062,218,Shoes,Accessories,4,4051.0,2026-03-03,Cash,Delivered,Nashik,16204.0
+1063,204,Mobile,Fashion,5,3640.0,2026-03-04,Credit Card,Delivered,Nashik,18200.0
+1064,225,Mobile,Electronics,4,3966.0,2026-03-05,UPI,Pending,Nashik,15864.0
+1065,228,Watch,Accessories,3,2526.0,2026-03-06,UPI,Cancelled,Nashik,7578.0
+1066,214,Laptop,Electronics,4,3114.0,2026-03-07,Cash,Cancelled,Thane,12456.0
+1067,218,Watch,Electronics,5,4152.0,2026-03-08,Credit Card,Pending,Nagpur,20760.0
+1068,226,Shoes,Fashion,2,795.0,2026-03-09,Credit Card,Pending,Pune,1590.0
+1069,209,Shoes,Fashion,4,928.0,2026-03-10,UPI,Pending,Pune,3712.0
+1070,226,Shoes,Fashion,2,1565.0,2026-03-11,UPI,Pending,Nashik,3130.0
+1071,221,Shoes,Fashion,3,4692.0,2026-03-12,Cash,Pending,Nashik,14076.0
+1072,202,Shoes,Fashion,1,898.0,2026-03-13,Cash,Cancelled,Mumbai,898.0
+1073,220,Headphones,Accessories,3,595.0,2026-03-14,Credit Card,Cancelled,Nagpur,1785.0
+1074,228,Mobile,Electronics,4,4371.0,2026-03-15,Debit Card,Pending,Thane,17484.0
+1075,215,Shoes,Electronics,2,4560.0,2026-03-16,Credit Card,Delivered,Pune,9120.0
+1076,228,Laptop,Electronics,2,2702.0,2026-03-17,UPI,Pending,Mumbai,5404.0
+1077,207,Laptop,Electronics,5,2019.0,2026-03-18,Credit Card,Delivered,Mumbai,10095.0
+1078,212,Laptop,Fashion,2,917.0,2026-03-19,Debit Card,Pending,Pune,1834.0
+1079,229,Laptop,Electronics,5,2982.0,2026-03-20,Cash,Pending,Thane,14910.0
+1080,208,Headphones,Accessories,1,3777.0,2026-03-21,Debit Card,Cancelled,Mumbai,3777.0
+1081,215,Laptop,Accessories,4,343.0,2026-03-22,Debit Card,Delivered,Mumbai,1372.0
+1082,203,Shoes,Electronics,5,3340.0,2026-03-23,Debit Card,Delivered,Nagpur,16700.0
+1083,214,Watch,Electronics,1,4691.0,2026-03-24,Cash,Cancelled,Thane,4691.0
+1084,217,Laptop,Accessories,2,3138.0,2026-03-25,Debit Card,Cancelled,Mumbai,6276.0
+1085,204,Headphones,Accessories,2,3836.0,2026-03-26,Debit Card,Cancelled,Thane,7672.0
+1086,218,Headphones,Fashion,1,3422.0,2026-03-27,Debit Card,Cancelled,Pune,3422.0
+1087,208,Laptop,Accessories,2,1367.0,2026-03-28,UPI,Delivered,Nashik,2734.0
+1088,204,Watch,Fashion,1,2816.0,2026-03-29,Debit Card,Delivered,Mumbai,2816.0
+1089,202,Laptop,Fashion,5,1262.0,2026-03-30,Cash,Pending,Nagpur,6310.0
+1090,230,Headphones,Fashion,5,2356.0,2026-03-31,Debit Card,Pending,Pune,11780.0
+1091,206,Mobile,Fashion,1,3182.0,2026-04-01,Debit Card,Cancelled,Thane,3182.0
+1092,222,Shoes,Fashion,5,3494.0,2026-04-02,Cash,Cancelled,Pune,17470.0
+1093,210,Headphones,Electronics,5,4929.0,2026-04-03,Debit Card,Cancelled,Mumbai,24645.0
+1094,204,Laptop,Accessories,5,1356.0,2026-04-04,Cash,Pending,Thane,6780.0
+1095,222,Shoes,Fashion,3,932.0,2026-04-05,Debit Card,Pending,Nashik,2796.0
+1096,229,Laptop,Accessories,4,4530.0,2026-04-06,Cash,Pending,Pune,18120.0
+1097,218,Laptop,Accessories,2,1153.0,2026-04-07,Debit Card,Pending,Mumbai,2306.0
+1098,226,Mobile,Fashion,3,2739.0,2026-04-08,Debit Card,Pending,Nagpur,8217.0
+1099,212,Shoes,Electronics,5,3524.0,2026-04-09,UPI,Pending,Thane,17620.0
+1100,202,Shoes,Fashion,1,3501.0,2026-04-10,UPI,Pending,Pune,3501.0
+1101,210,Mobile,Electronics,5,1742.0,2026-04-11,Debit Card,Cancelled,Pune,8710.0
+1102,230,Headphones,Accessories,4,1391.0,2026-04-12,Debit Card,Cancelled,Nashik,5564.0
+1103,204,Laptop,Electronics,5,3193.0,2026-04-13,Credit Card,Cancelled,Nashik,15965.0
+1104,214,Watch,Electronics,1,2881.0,2026-04-14,Cash,Cancelled,Nagpur,2881.0
+1105,216,Laptop,Electronics,4,1417.0,2026-04-15,Credit Card,Pending,Nagpur,5668.0
+1106,215,Laptop,Accessories,5,1740.0,2026-04-16,UPI,Delivered,Mumbai,8700.0
+1107,208,Headphones,Accessories,4,3436.0,2026-04-17,UPI,Pending,Mumbai,13744.0
+1108,214,Laptop,Electronics,2,2586.0,2026-04-18,UPI,Delivered,Nagpur,5172.0
+1109,223,Mobile,Electronics,2,3919.0,2026-04-19,UPI,Cancelled,Nagpur,7838.0
+1110,228,Mobile,Fashion,5,1588.0,2026-04-20,Debit Card,Pending,Thane,7940.0
+1111,225,Shoes,Electronics,4,2056.0,2026-04-21,UPI,Cancelled,Nashik,8224.0
+1112,230,Watch,Fashion,1,1565.0,2026-04-22,Debit Card,Pending,Mumbai,1565.0
+1113,208,Laptop,Electronics,5,699.0,2026-04-23,Debit Card,Cancelled,Nashik,3495.0
+1114,221,Laptop,Fashion,2,1880.0,2026-04-24,UPI,Delivered,Nashik,3760.0
+1115,216,Headphones,Accessories,2,710.0,2026-04-25,UPI,Delivered,Nagpur,1420.0
+1116,213,Mobile,Electronics,5,4512.0,2026-04-26,Cash,Delivered,Thane,22560.0
+1117,218,Watch,Electronics,4,1524.0,2026-04-27,Credit Card,Pending,Pune,6096.0
+1118,215,Shoes,Electronics,2,1355.0,2026-04-28,UPI,Delivered,Thane,2710.0
+1119,221,Mobile,Electronics,4,2027.0,2026-04-29,Cash,Pending,Thane,8108.0
+1120,224,Shoes,Fashion,2,3341.0,2026-04-30,Cash,Delivered,Nashik,6682.0
